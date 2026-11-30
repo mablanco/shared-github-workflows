@@ -64,7 +64,7 @@ jobs:
           cache-to: type=gha,mode=max
 
       - name: Scan image for vulnerabilities 📡
-        uses: anchore/scan-action@v7.4.2
+        uses: anchore/scan-action@v7.4.3
         id: scan
         with:
           image: ${{ inputs.container-registry }}/${{ inputs.image-name }}:${{ steps.meta.outputs.version }}
